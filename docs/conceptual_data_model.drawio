@@ -737,7 +737,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="wfNpftUHeHeDkHycvppP" name="05 - Eventos e Entregáveis">
-        <mxGraphModel dx="928" dy="788" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1682" dy="1167" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="Tjpf1SoKOCRFY0EGsa_g-0"/>
                 <mxCell id="Tjpf1SoKOCRFY0EGsa_g-1" parent="Tjpf1SoKOCRFY0EGsa_g-0"/>
@@ -781,7 +781,7 @@
                 <mxCell id="tI7dLboXHUDIWdXwYNnR-1" parent="tI7dLboXHUDIWdXwYNnR-0" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div style=&quot;line-height: 0%;&quot;&gt;&lt;p&gt;Data de consumo&lt;/p&gt;&lt;p&gt;Quantidade consumida&lt;/p&gt;&lt;p&gt;Status&lt;/p&gt;&lt;p&gt;Observações&lt;/p&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="70" width="170" y="50" as="geometry"/>
                 </mxCell>
-                <mxCell id="izFTB-otlNuuApscKxfW-3" edge="1" parent="Tjpf1SoKOCRFY0EGsa_g-1" source="tI7dLboXHUDIWdXwYNnR-2" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;libavoidRouting=1;" target="tI7dLboXHUDIWdXwYNnR-14">
+                <mxCell id="izFTB-otlNuuApscKxfW-3" edge="1" parent="Tjpf1SoKOCRFY0EGsa_g-1" source="tI7dLboXHUDIWdXwYNnR-2" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;libavoidRouting=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="tI7dLboXHUDIWdXwYNnR-14">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
                             <mxPoint x="-240" y="5"/>
