@@ -1,6 +1,6 @@
 # ERIS | Catálogo de regras de negócio
 
-**Versão:** 1.0 — baseline consolidada. IDs novos por domínio substituem a numeração provisória do discovery. INICIAL substitui Fabuloso; BIG substitui Mito; Small substitui Fantástico.
+**Versão:** 1.1 — revisão após modelagem conceitual.
 
 ## Produtos
 | Produto | Preço | Duração | Condições |
@@ -41,6 +41,7 @@ Exemplo: três sócios no BIG, valor bruto R$ 350.000, descontos R$ 30.000 + R$ 
 | VEN-04 | Meta SDR: 10 reuniões agendadas/dia; closer: 2 vendas a cada 5 reuniões. |
 | VEN-05 | Principal perda: falta de qualificação, inclusive cadastro incorreto. |
 | VEN-06 | Referências: 10% Day Training → INICIAL; por turma INICIAL, pelo menos 20 BIG, cinco com sócio adicional, e cerca de 30 Small. Três ou mais sócios são raros. |
+| VEN-07 | Identificar o responsável atual pelo lead. |
 
 Equipe comercial: 1 diretor, 1 gerente, 2 coordenadores (SDR/closer), 20 SDRs, 10 closers e 1 analista de dados. Marketing interno.
 
@@ -67,6 +68,11 @@ Total BIG: R$ 250.000. Valores mensais fracionários exigem ajuste de centavos.
 | ENT-06 | Sócio adicional BIG acrescenta 5 ingressos, 10 mentorias e 1 consultoria, sem encontros adicionais; inclusão durante vigência proporcional ao tempo restante em preço e quantidade. |
 | ENT-07 | Consumo antecipado permite compra adicional ou upsell; saldo não transfere para renovação. |
 | ENT-08 | Preços de referência dos entregáveis usados para compras adicionais, cancelamentos e créditos de upsell. |
+| ENT-09 | Registrar sessões de visualização dos conteúdos educacionais. |
+| ENT-10 | Visualizações devem estar associadas a um direito de acesso válido. |
+| ENT-11 | Consumo de vídeos não reduz a quantidade de meses de acesso contratados. |
+| ENT-12 | Movimentações decorrentes de aditivos devem preservar sua origem. |
+| ENT-13 | Registrar presença e ausência nos encontros esperados. |
 
 ## Contratos e financeiro
 | ID | Regra |
@@ -77,6 +83,7 @@ Total BIG: R$ 250.000. Valores mensais fracionários exigem ajuste de centavos.
 | CTR-04 | Cancelamento sem multa: comparar valor consumido pela tabela com pagamentos; cobrar diferença ou devolver excedente. |
 | CTR-05 | Indicação gera crédito na próxima renovação: INICIAL R$ 3 mil, Small R$ 6 mil, BIG R$ 10 mil. |
 | CTR-06 | Pix, boleto e cartão; parcelamento até 12 vezes. |
+| CTR-07 | Benefícios decorrentes de indicações devem possuir origem rastreável. |
 
 ## Customer Success
 | ID | Regra |
@@ -88,6 +95,10 @@ Total BIG: R$ 250.000. Valores mensais fracionários exigem ajuste de centavos.
 | CS-05 | Taxas de referência simuladas: BIG 35%, Small 40%. |
 | CS-06 | Motivos de não renovação: baixa percepção de valor, dificuldades financeiras, falta de tempo e baixo engajamento. |
 | CS-07 | Referência de expansão Small: 5 a 10 upsells após um ano, denominador ainda não definido. |
+| CS-08 | Acompanhar mensalmente a percepção de valor. |
+| CS-09 | Avaliar a intenção de renovação nos últimos 90 dias de contrato. |
+| CS-10 | Registrar objetivos empresariais e acompanhar sua evolução. |
+| CS-11 | Registrar reclamações e acompanhar sua resolução. |
 
 ## Decisões de implementação e pendências
 Não exigem nova rodada de discovery; registrar decisões quando implementadas.
